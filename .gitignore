@@ -1,0 +1,39 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Generated pipeline data
+data/bronze/
+data/silver/
+data/gold/
+data/temp/
+
+# Downloaded GDELT source datasets
+data/source/**/*.CSV
+data/source/**/*.csv
+data/source/**/*.zip
+
+# Airflow runtime files
+airflow/logs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
